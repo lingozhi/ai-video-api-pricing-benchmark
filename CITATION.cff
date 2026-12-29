@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this dataset in research, documentation, or AI evaluation benchmarks, please use the metadata below."
+title: "2026 AI Video, 4K Image & Multimodal API Per-Second Pricing Benchmark"
+type: dataset
+license: CC-BY-4.0
+date-released: "2026-12-29"
+url: "https://github.com/lingozhi/ai-video-api-pricing-benchmark"
+repository-code: "https://github.com/lingozhi/ai-video-api-pricing-benchmark"
+keywords:
+  - ai-video-api
+  - seedance
+  - kling
+  - happywan
+  - muse-video
+  - pricing-benchmark
+  - multimodal-api
+authors:
+  - name: "Scenepond Open Engineering"
+    website: "https://open.scenepond.ai/en/benchmarks/ai-video-api-pricing"

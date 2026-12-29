@@ -1,0 +1,43 @@
+{
+  "profile": "tabular-data-package",
+  "name": "ai-video-api-pricing-benchmark",
+  "title": "2026 AI Video, 4K Image & Multimodal API Per-Second Pricing Benchmark",
+  "description": "Machine-readable CC BY 4.0 dataset comparing live per-second AI video generation tariffs (Muse Video 2, HappyWan 45s, Seedance 2.6 / 2.5, Kling 4.5, Veo, MiniMax), 4K commercial image tariffs, minimum deposit thresholds, and failed-task billing policies.",
+  "homepage": "https://open.scenepond.ai/en/benchmarks/ai-video-api-pricing",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "latest-model-tariffs",
+      "path": "data/latest.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          { "name": "model_id", "type": "string" },
+          { "name": "display_name", "type": "string" },
+          { "name": "developer", "type": "string" },
+          { "name": "category", "type": "string" },
+          { "name": "task_type", "type": "string" },
+          { "name": "starting_usd", "type": "number" },
+          { "name": "billing_unit", "type": "string" },
+          { "name": "yield_per_1_usd", "type": "string" },
+          { "name": "native_audio", "type": "boolean" },
+          { "name": "off_peak_half_price", "type": "boolean" },
+          { "name": "updated_at", "type": "datetime" }
+        ]
+      }
+    },
+    {
+      "name": "provider-billing-policies",
+      "path": "data/providers.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}
