@@ -1,96 +1,96 @@
 model_id,display_name,developer,category,task_type,starting_usd,billing_unit,yield_per_1_usd,native_audio,off_peak_half_price,updated_at
-scenepond-ns/muse-video-2/image-to-video,Muse Video 2 · NS,Meta,video,Image to video,0.009558823529411765,second,~104s per $1,false,false,2026-12-30T11:54:03.432Z
-scenepond-ns/muse-video-2/reference-to-video,Muse Video 2 · NS,Meta,video,Reference to video,0.009558823529411765,second,~104s per $1,false,false,2026-12-30T11:54:03.432Z
-scenepond-ns/muse-video-2/text-to-video,Muse Video 2 · NS,Meta,video,Text to video,0.009558823529411765,second,~104s per $1,false,false,2026-12-30T11:54:03.432Z
-minimax/h3-max-turbo/image-to-video,MiniMax H3 Max Turbo,MiniMax,video,Image to video,0.017,second,~58s per $1,true,false,2026-12-30T11:54:03.432Z
-minimax/h3-max-turbo/text-to-video,MiniMax H3 Max Turbo,MiniMax,video,Text to video,0.017,second,~58s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan-jh/image-to-video,HappyWan · JH,Alibaba,video,Image to video,0.01764705882352941,second,~56s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan-jh/reference-to-video,HappyWan · JH,Alibaba,video,Reference to video,0.01764705882352941,second,~56s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan-jh/text-to-video,HappyWan · JH,Alibaba,video,Text to video,0.01764705882352941,second,~56s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.5-flash/image-to-video,Seedance 2.5 Flash · JS,ByteDance,video,Image to video,0.018907563025210083,second,~52s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.5-flash/reference-to-video,Seedance 2.5 Flash · JS,ByteDance,video,Reference to video,0.018907563025210083,second,~52s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.5-flash/text-to-video,Seedance 2.5 Flash · JS,ByteDance,video,Text to video,0.018907563025210083,second,~52s per $1,true,false,2026-12-30T11:54:03.432Z
-google/gemini-omni-flash/v1.1/image-to-video,Gemini Omni 1.1 Flash,Google,video,Image to video,0.0204,second,~49s per $1,false,false,2026-12-30T11:54:03.432Z
-google/gemini-omni-flash/v1.1/text-to-video,Gemini Omni 1.1 Flash,Google,video,Text to video,0.0204,second,~49s per $1,false,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.5/reference-to-video,Seedance 2.5 · JS,ByteDance,video,Reference to video,0.023109243697478993,second,~43s per $1,true,false,2026-12-30T11:54:03.432Z
-google/gemini-omni-flash/v1.2/image-to-video,Gemini Omni 1.2 Flash,Google,video,Image to video,0.023172,second,~43s per $1,false,false,2026-12-30T11:54:03.432Z
-google/gemini-omni-flash/v1.2/reference-to-video,Gemini Omni 1.2 Flash,Google,video,Reference to video,0.023172,second,~43s per $1,false,false,2026-12-30T11:54:03.432Z
-google/gemini-omni-flash/v1.2/text-to-video,Gemini Omni 1.2 Flash,Google,video,Text to video,0.023172,second,~43s per $1,false,false,2026-12-30T11:54:03.432Z
-alibaba/wan-3.0/image-to-video,Wan 3.0,Alibaba,video,Image to video,0.023375,second,~42s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/wan-3.0/reference-to-video,Wan 3.0,Alibaba,video,Reference to video,0.023375,second,~42s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/wan-3.0/text-to-video,Wan 3.0,Alibaba,video,Text to video,0.023375,second,~42s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.0/image-to-video,Seedance 2.0 · JS,ByteDance,video,Image to video,0.025210084033613446,second,~39s per $1,false,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.0/reference-to-video,Seedance 2.0 · JS,ByteDance,video,Reference to video,0.025210084033613446,second,~39s per $1,false,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.0/text-to-video,Seedance 2.0 · JS,ByteDance,video,Text to video,0.025210084033613446,second,~39s per $1,false,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.6-flash/image-to-video,Seedance 2.6 Flash · JS,ByteDance,video,Image to video,0.026470588235294117,second,~37s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.6-flash/reference-to-video,Seedance 2.6 Flash · JS,ByteDance,video,Reference to video,0.026470588235294117,second,~37s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.6-flash/text-to-video,Seedance 2.6 Flash · JS,ByteDance,video,Text to video,0.026470588235294117,second,~37s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.0-mini/image-to-video,Seedance 2.0 Mini,ByteDance,video,Image to video,0.0281232,second,~35s per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.0-mini/text-to-video,Seedance 2.0 Mini,ByteDance,video,Text to video,0.0281232,second,~35s per $1,false,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.5/image-to-video,Seedance 2.5 · JS,ByteDance,video,Image to video,0.029411764705882353,second,~34s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.5/text-to-video,Seedance 2.5 · JS,ByteDance,video,Text to video,0.029411764705882353,second,~34s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan/image-to-video,HappyWan,Alibaba,video,Image to video,0.030882352941176472,second,~32s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan/reference-to-video,HappyWan,Alibaba,video,Reference to video,0.030882352941176472,second,~32s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan/text-to-video,HappyWan,Alibaba,video,Text to video,0.030882352941176472,second,~32s per $1,true,false,2026-12-30T11:54:03.432Z
-minimax/h3-max/image-to-video,MiniMax H3 Max,MiniMax,video,Image to video,0.034,second,~29s per $1,true,false,2026-12-30T11:54:03.432Z
-minimax/h3-max/text-to-video,MiniMax H3 Max,MiniMax,video,Text to video,0.034,second,~29s per $1,true,false,2026-12-30T11:54:03.432Z
-minimax/h3/image-to-video,MiniMax H3,MiniMax,video,Image to video,0.034,second,~29s per $1,true,false,2026-12-30T11:54:03.432Z
-minimax/h3/text-to-video,MiniMax H3,MiniMax,video,Text to video,0.034,second,~29s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-ks/kling-v4.5-preview/image-to-video,Kling 4.5 Preview · KS,Kling,video,Image to video,0.03528,second,~28s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-ks/kling-v4.5-preview/text-to-video,Kling 4.5 Preview · KS,Kling,video,Text to video,0.03528,second,~28s per $1,true,false,2026-12-30T11:54:03.432Z
-blackforestlabs/flux-3/image-to-video/draft,FLUX 3 Draft,Black Forest Labs,video,Image to video,0.0408,second,~24s per $1,false,false,2026-12-30T11:54:03.432Z
-blackforestlabs/flux-3/text-to-video/draft,FLUX 3 Draft,Black Forest Labs,video,Text to video,0.0408,second,~24s per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.0/image-to-video,Seedance 2.0,ByteDance,video,Image to video,0.0449968,second,~22s per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.0/text-to-video,Seedance 2.0,ByteDance,video,Text to video,0.0449968,second,~22s per $1,false,false,2026-12-30T11:54:03.432Z
-alibaba/happywan-prime/image-to-video,HappyWan Prime,Alibaba,video,Image to video,0.04632352941176471,second,~21s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan-prime/reference-to-video,HappyWan Prime,Alibaba,video,Reference to video,0.04632352941176471,second,~21s per $1,true,false,2026-12-30T11:54:03.432Z
-alibaba/happywan-prime/text-to-video,HappyWan Prime,Alibaba,video,Text to video,0.04632352941176471,second,~21s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6-flash/reference-to-video,Seedance 2.6 Flash,ByteDance,video,Reference to video,0.0484,second,~20s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6-flash/video-edit,Seedance 2.6 Flash,ByteDance,video,Video editing,0.0484,second,~20s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6-flash/video-extend,Seedance 2.6 Flash,ByteDance,video,Video extension,0.0484,second,~20s per $1,true,false,2026-12-30T11:54:03.432Z
-kwaivgi/kling-v4.5-preview/image-to-video,Kling 4.5 Preview,Kling,video,Image to video,0.051470588235294115,second,~19s per $1,true,false,2026-12-30T11:54:03.432Z
-kwaivgi/kling-v4.5-preview/text-to-video,Kling 4.5 Preview,Kling,video,Text to video,0.051470588235294115,second,~19s per $1,true,false,2026-12-30T11:54:03.432Z
-meta/muse-video-2/image-to-video,Muse Video 2,Meta,video,Image to video,0.056,second,~17s per $1,false,false,2026-12-30T11:54:03.432Z
-meta/muse-video-2/reference-to-video,Muse Video 2,Meta,video,Reference to video,0.056,second,~17s per $1,false,false,2026-12-30T11:54:03.432Z
-meta/muse-video-2/text-to-video,Muse Video 2,Meta,video,Text to video,0.056,second,~17s per $1,false,false,2026-12-30T11:54:03.432Z
-lightricks/ltx-2.5/image-to-video/fast,LTX-2.5 Fast,Lightricks,video,Image to video,0.0612,second,~16s per $1,false,false,2026-12-30T11:54:03.432Z
-lightricks/ltx-2.5/text-to-video/fast,LTX-2.5 Fast,Lightricks,video,Text to video,0.0612,second,~16s per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6-flash/image-to-video,Seedance 2.6 Flash,ByteDance,video,Image to video,0.08120000000000001,second,~12s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6-flash/text-to-video,Seedance 2.6 Flash,ByteDance,video,Text to video,0.08120000000000001,second,~12s per $1,true,false,2026-12-30T11:54:03.432Z
-lightricks/ltx-2.5/image-to-video/pro,LTX-2.5 Pro,Lightricks,video,Image to video,0.0816,second,~12s per $1,false,false,2026-12-30T11:54:03.432Z
-lightricks/ltx-2.5/text-to-video/pro,LTX-2.5 Pro,Lightricks,video,Text to video,0.0816,second,~12s per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.5/image-to-video,Seedance 2.5,ByteDance,video,Image to video,0.08224000000000001,second,~12s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.5/text-to-video,Seedance 2.5,ByteDance,video,Text to video,0.08224000000000001,second,~12s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.6/image-to-video,Seedance 2.6 · JS,ByteDance,video,Image to video,0.08235294117647059,second,~12s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.6/reference-to-video,Seedance 2.6 · JS,ByteDance,video,Reference to video,0.08235294117647059,second,~12s per $1,true,false,2026-12-30T11:54:03.432Z
-scenepond-js/seedance-2.6/text-to-video,Seedance 2.6 · JS,ByteDance,video,Text to video,0.08235294117647059,second,~12s per $1,true,false,2026-12-30T11:54:03.432Z
-sand-ai/magi-2/image-to-video,MAGI-2,Sand AI,video,Image to video,0.088,second,~11s per $1,false,false,2026-12-30T11:54:03.432Z
-sand-ai/magi-2/reference-to-video,MAGI-2,Sand AI,video,Reference to video,0.088,second,~11s per $1,false,false,2026-12-30T11:54:03.432Z
-sand-ai/magi-2/text-to-video,MAGI-2,Sand AI,video,Text to video,0.088,second,~11s per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6/reference-to-video,Seedance 2.6,ByteDance,video,Reference to video,0.12096000000000001,second,~8s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6/video-edit,Seedance 2.6,ByteDance,video,Video editing,0.12096000000000001,second,~8s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6/video-extend,Seedance 2.6,ByteDance,video,Video extension,0.12096000000000001,second,~8s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6/image-to-video,Seedance 2.6,ByteDance,video,Image to video,0.20216,second,~4s per $1,true,false,2026-12-30T11:54:03.432Z
-bytedance/seedance-2.6/text-to-video,Seedance 2.6,ByteDance,video,Text to video,0.20216,second,~4s per $1,true,false,2026-12-30T11:54:03.432Z
-recraft/v4.1/flash/text-to-image,Recraft V4.1 Flash,Recraft,image,Text to image,0.00476,image,~210 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.5/flare/edit,GPT Image 2.5 Flare,OpenAI,image,Image to image,0.005,image,~200 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.5/flare/text-to-image,GPT Image 2.5 Flare,OpenAI,image,Text to image,0.005,image,~200 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.5/sunburst/edit,GPT Image 2.5 Sunburst,OpenAI,image,Image to image,0.005,image,~200 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.5/sunburst/text-to-image,GPT Image 2.5 Sunburst,OpenAI,image,Text to image,0.005,image,~200 images per $1,false,false,2026-12-30T11:54:03.432Z
-meta/muse-image/text-to-image,Muse Image,Meta,image,Text to image,0.0068,image,~147 images per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedream/v5.5/edit,Seedream V5.5,ByteDance,image,Image to image,0.02,image,~50 images per $1,false,false,2026-12-30T11:54:03.432Z
-bytedance/seedream/v5.5/text-to-image,Seedream V5.5,ByteDance,image,Text to image,0.02,image,~50 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.6/flare/edit,GPT Image 2.6 Flare,OpenAI,image,Image to image,0.02,image,~50 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.6/flare/text-to-image,GPT Image 2.6 Flare,OpenAI,image,Text to image,0.02,image,~50 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.6/sunburst/edit,GPT Image 2.6 Sunburst,OpenAI,image,Image to image,0.02,image,~50 images per $1,false,false,2026-12-30T11:54:03.432Z
-openai/gpt-image-2.6/sunburst/text-to-image,GPT Image 2.6 Sunburst,OpenAI,image,Text to image,0.02,image,~50 images per $1,false,false,2026-12-30T11:54:03.432Z
-google/nano-banana-3/edit,Nano Banana 3,Google,image,Image to image,0.027,image,~37 images per $1,false,false,2026-12-30T11:54:03.432Z
-google/nano-banana-3/text-to-image,Nano Banana 3,Google,image,Text to image,0.027,image,~37 images per $1,false,false,2026-12-30T11:54:03.432Z
-xai/grok-imagine-image/v2.0/edit,Grok Imagine Image 2.0,xAI,image,Image to image,0.0272,image,~36 images per $1,false,false,2026-12-30T11:54:03.432Z
-xai/grok-imagine-image/v2.0/text-to-image,Grok Imagine Image 2.0,xAI,image,Text to image,0.0272,image,~36 images per $1,false,false,2026-12-30T11:54:03.432Z
-deepseek-flash,DeepSeek Flash,DeepSeek,text,Chat,0.099,1M tokens,~10.1M tokens per $1,false,true,2026-12-30T11:54:03.432Z
-gpt-6-luna,GPT-6 Luna,OpenAI,text,Chat,0.1,1M tokens,~10.0M tokens per $1,false,false,2026-12-30T11:54:03.432Z
-deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,text,Chat,0.4356,1M tokens,~2.3M tokens per $1,false,true,2026-12-30T11:54:03.432Z
-gpt-6-sol,GPT-6 Sol,OpenAI,text,Chat,2,1M tokens,~0.5M tokens per $1,false,false,2026-12-30T11:54:03.432Z
-gpt-6.1-sol,GPT-6.1 Sol,OpenAI,text,Chat,2,1M tokens,~0.5M tokens per $1,false,false,2026-12-30T11:54:03.432Z
-gpt-6-astra,GPT-6 Astra,OpenAI,text,Chat,10,1M tokens,~0.1M tokens per $1,false,false,2026-12-30T11:54:03.432Z
+scenepond-ns/muse-video-2/image-to-video,Muse Video 2 · NS,Meta,video,Image to video,0.009558823529411765,second,~104s per $1,false,false,2026-12-31T12:21:04.268Z
+scenepond-ns/muse-video-2/reference-to-video,Muse Video 2 · NS,Meta,video,Reference to video,0.009558823529411765,second,~104s per $1,false,false,2026-12-31T12:21:04.268Z
+scenepond-ns/muse-video-2/text-to-video,Muse Video 2 · NS,Meta,video,Text to video,0.009558823529411765,second,~104s per $1,false,false,2026-12-31T12:21:04.268Z
+minimax/h3-max-turbo/image-to-video,MiniMax H3 Max Turbo,MiniMax,video,Image to video,0.017,second,~58s per $1,true,false,2026-12-31T12:21:04.268Z
+minimax/h3-max-turbo/text-to-video,MiniMax H3 Max Turbo,MiniMax,video,Text to video,0.017,second,~58s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan-jh/image-to-video,HappyWan · JH,Alibaba,video,Image to video,0.01764705882352941,second,~56s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan-jh/reference-to-video,HappyWan · JH,Alibaba,video,Reference to video,0.01764705882352941,second,~56s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan-jh/text-to-video,HappyWan · JH,Alibaba,video,Text to video,0.01764705882352941,second,~56s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.5-flash/image-to-video,Seedance 2.5 Flash · JS,ByteDance,video,Image to video,0.018907563025210083,second,~52s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.5-flash/reference-to-video,Seedance 2.5 Flash · JS,ByteDance,video,Reference to video,0.018907563025210083,second,~52s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.5-flash/text-to-video,Seedance 2.5 Flash · JS,ByteDance,video,Text to video,0.018907563025210083,second,~52s per $1,true,false,2026-12-31T12:21:04.268Z
+google/gemini-omni-flash/v1.1/image-to-video,Gemini Omni 1.1 Flash,Google,video,Image to video,0.0204,second,~49s per $1,false,false,2026-12-31T12:21:04.268Z
+google/gemini-omni-flash/v1.1/text-to-video,Gemini Omni 1.1 Flash,Google,video,Text to video,0.0204,second,~49s per $1,false,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.5/reference-to-video,Seedance 2.5 · JS,ByteDance,video,Reference to video,0.023109243697478993,second,~43s per $1,true,false,2026-12-31T12:21:04.268Z
+google/gemini-omni-flash/v1.2/image-to-video,Gemini Omni 1.2 Flash,Google,video,Image to video,0.023172,second,~43s per $1,false,false,2026-12-31T12:21:04.268Z
+google/gemini-omni-flash/v1.2/reference-to-video,Gemini Omni 1.2 Flash,Google,video,Reference to video,0.023172,second,~43s per $1,false,false,2026-12-31T12:21:04.268Z
+google/gemini-omni-flash/v1.2/text-to-video,Gemini Omni 1.2 Flash,Google,video,Text to video,0.023172,second,~43s per $1,false,false,2026-12-31T12:21:04.268Z
+alibaba/wan-3.0/image-to-video,Wan 3.0,Alibaba,video,Image to video,0.023375,second,~42s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/wan-3.0/reference-to-video,Wan 3.0,Alibaba,video,Reference to video,0.023375,second,~42s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/wan-3.0/text-to-video,Wan 3.0,Alibaba,video,Text to video,0.023375,second,~42s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.0/image-to-video,Seedance 2.0 · JS,ByteDance,video,Image to video,0.025210084033613446,second,~39s per $1,false,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.0/reference-to-video,Seedance 2.0 · JS,ByteDance,video,Reference to video,0.025210084033613446,second,~39s per $1,false,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.0/text-to-video,Seedance 2.0 · JS,ByteDance,video,Text to video,0.025210084033613446,second,~39s per $1,false,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.6-flash/image-to-video,Seedance 2.6 Flash · JS,ByteDance,video,Image to video,0.026470588235294117,second,~37s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.6-flash/reference-to-video,Seedance 2.6 Flash · JS,ByteDance,video,Reference to video,0.026470588235294117,second,~37s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.6-flash/text-to-video,Seedance 2.6 Flash · JS,ByteDance,video,Text to video,0.026470588235294117,second,~37s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.0-mini/image-to-video,Seedance 2.0 Mini,ByteDance,video,Image to video,0.0281232,second,~35s per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.0-mini/text-to-video,Seedance 2.0 Mini,ByteDance,video,Text to video,0.0281232,second,~35s per $1,false,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.5/image-to-video,Seedance 2.5 · JS,ByteDance,video,Image to video,0.029411764705882353,second,~34s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.5/text-to-video,Seedance 2.5 · JS,ByteDance,video,Text to video,0.029411764705882353,second,~34s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan/image-to-video,HappyWan,Alibaba,video,Image to video,0.030882352941176472,second,~32s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan/reference-to-video,HappyWan,Alibaba,video,Reference to video,0.030882352941176472,second,~32s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan/text-to-video,HappyWan,Alibaba,video,Text to video,0.030882352941176472,second,~32s per $1,true,false,2026-12-31T12:21:04.268Z
+minimax/h3-max/image-to-video,MiniMax H3 Max,MiniMax,video,Image to video,0.034,second,~29s per $1,true,false,2026-12-31T12:21:04.268Z
+minimax/h3-max/text-to-video,MiniMax H3 Max,MiniMax,video,Text to video,0.034,second,~29s per $1,true,false,2026-12-31T12:21:04.268Z
+minimax/h3/image-to-video,MiniMax H3,MiniMax,video,Image to video,0.034,second,~29s per $1,true,false,2026-12-31T12:21:04.268Z
+minimax/h3/text-to-video,MiniMax H3,MiniMax,video,Text to video,0.034,second,~29s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-ks/kling-v4.5-preview/image-to-video,Kling 4.5 Preview · KS,Kling,video,Image to video,0.03528,second,~28s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-ks/kling-v4.5-preview/text-to-video,Kling 4.5 Preview · KS,Kling,video,Text to video,0.03528,second,~28s per $1,true,false,2026-12-31T12:21:04.268Z
+blackforestlabs/flux-3/image-to-video/draft,FLUX 3 Draft,Black Forest Labs,video,Image to video,0.0408,second,~24s per $1,false,false,2026-12-31T12:21:04.268Z
+blackforestlabs/flux-3/text-to-video/draft,FLUX 3 Draft,Black Forest Labs,video,Text to video,0.0408,second,~24s per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.0/image-to-video,Seedance 2.0,ByteDance,video,Image to video,0.0449968,second,~22s per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.0/text-to-video,Seedance 2.0,ByteDance,video,Text to video,0.0449968,second,~22s per $1,false,false,2026-12-31T12:21:04.268Z
+alibaba/happywan-prime/image-to-video,HappyWan Prime,Alibaba,video,Image to video,0.04632352941176471,second,~21s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan-prime/reference-to-video,HappyWan Prime,Alibaba,video,Reference to video,0.04632352941176471,second,~21s per $1,true,false,2026-12-31T12:21:04.268Z
+alibaba/happywan-prime/text-to-video,HappyWan Prime,Alibaba,video,Text to video,0.04632352941176471,second,~21s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6-flash/reference-to-video,Seedance 2.6 Flash,ByteDance,video,Reference to video,0.0484,second,~20s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6-flash/video-edit,Seedance 2.6 Flash,ByteDance,video,Video editing,0.0484,second,~20s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6-flash/video-extend,Seedance 2.6 Flash,ByteDance,video,Video extension,0.0484,second,~20s per $1,true,false,2026-12-31T12:21:04.268Z
+kwaivgi/kling-v4.5-preview/image-to-video,Kling 4.5 Preview,Kling,video,Image to video,0.051470588235294115,second,~19s per $1,true,false,2026-12-31T12:21:04.268Z
+kwaivgi/kling-v4.5-preview/text-to-video,Kling 4.5 Preview,Kling,video,Text to video,0.051470588235294115,second,~19s per $1,true,false,2026-12-31T12:21:04.268Z
+meta/muse-video-2/image-to-video,Muse Video 2,Meta,video,Image to video,0.056,second,~17s per $1,false,false,2026-12-31T12:21:04.268Z
+meta/muse-video-2/reference-to-video,Muse Video 2,Meta,video,Reference to video,0.056,second,~17s per $1,false,false,2026-12-31T12:21:04.268Z
+meta/muse-video-2/text-to-video,Muse Video 2,Meta,video,Text to video,0.056,second,~17s per $1,false,false,2026-12-31T12:21:04.268Z
+lightricks/ltx-2.5/image-to-video/fast,LTX-2.5 Fast,Lightricks,video,Image to video,0.0612,second,~16s per $1,false,false,2026-12-31T12:21:04.268Z
+lightricks/ltx-2.5/text-to-video/fast,LTX-2.5 Fast,Lightricks,video,Text to video,0.0612,second,~16s per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6-flash/image-to-video,Seedance 2.6 Flash,ByteDance,video,Image to video,0.08120000000000001,second,~12s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6-flash/text-to-video,Seedance 2.6 Flash,ByteDance,video,Text to video,0.08120000000000001,second,~12s per $1,true,false,2026-12-31T12:21:04.268Z
+lightricks/ltx-2.5/image-to-video/pro,LTX-2.5 Pro,Lightricks,video,Image to video,0.0816,second,~12s per $1,false,false,2026-12-31T12:21:04.268Z
+lightricks/ltx-2.5/text-to-video/pro,LTX-2.5 Pro,Lightricks,video,Text to video,0.0816,second,~12s per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.5/image-to-video,Seedance 2.5,ByteDance,video,Image to video,0.08224000000000001,second,~12s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.5/text-to-video,Seedance 2.5,ByteDance,video,Text to video,0.08224000000000001,second,~12s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.6/image-to-video,Seedance 2.6 · JS,ByteDance,video,Image to video,0.08235294117647059,second,~12s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.6/reference-to-video,Seedance 2.6 · JS,ByteDance,video,Reference to video,0.08235294117647059,second,~12s per $1,true,false,2026-12-31T12:21:04.268Z
+scenepond-js/seedance-2.6/text-to-video,Seedance 2.6 · JS,ByteDance,video,Text to video,0.08235294117647059,second,~12s per $1,true,false,2026-12-31T12:21:04.268Z
+sand-ai/magi-2/image-to-video,MAGI-2,Sand AI,video,Image to video,0.088,second,~11s per $1,false,false,2026-12-31T12:21:04.268Z
+sand-ai/magi-2/reference-to-video,MAGI-2,Sand AI,video,Reference to video,0.088,second,~11s per $1,false,false,2026-12-31T12:21:04.268Z
+sand-ai/magi-2/text-to-video,MAGI-2,Sand AI,video,Text to video,0.088,second,~11s per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6/reference-to-video,Seedance 2.6,ByteDance,video,Reference to video,0.12096000000000001,second,~8s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6/video-edit,Seedance 2.6,ByteDance,video,Video editing,0.12096000000000001,second,~8s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6/video-extend,Seedance 2.6,ByteDance,video,Video extension,0.12096000000000001,second,~8s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6/image-to-video,Seedance 2.6,ByteDance,video,Image to video,0.20216,second,~4s per $1,true,false,2026-12-31T12:21:04.268Z
+bytedance/seedance-2.6/text-to-video,Seedance 2.6,ByteDance,video,Text to video,0.20216,second,~4s per $1,true,false,2026-12-31T12:21:04.268Z
+recraft/v4.1/flash/text-to-image,Recraft V4.1 Flash,Recraft,image,Text to image,0.00476,image,~210 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.5/flare/edit,GPT Image 2.5 Flare,OpenAI,image,Image to image,0.005,image,~200 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.5/flare/text-to-image,GPT Image 2.5 Flare,OpenAI,image,Text to image,0.005,image,~200 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.5/sunburst/edit,GPT Image 2.5 Sunburst,OpenAI,image,Image to image,0.005,image,~200 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.5/sunburst/text-to-image,GPT Image 2.5 Sunburst,OpenAI,image,Text to image,0.005,image,~200 images per $1,false,false,2026-12-31T12:21:04.268Z
+meta/muse-image/text-to-image,Muse Image,Meta,image,Text to image,0.0068,image,~147 images per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedream/v5.5/edit,Seedream V5.5,ByteDance,image,Image to image,0.02,image,~50 images per $1,false,false,2026-12-31T12:21:04.268Z
+bytedance/seedream/v5.5/text-to-image,Seedream V5.5,ByteDance,image,Text to image,0.02,image,~50 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.6/flare/edit,GPT Image 2.6 Flare,OpenAI,image,Image to image,0.02,image,~50 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.6/flare/text-to-image,GPT Image 2.6 Flare,OpenAI,image,Text to image,0.02,image,~50 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.6/sunburst/edit,GPT Image 2.6 Sunburst,OpenAI,image,Image to image,0.02,image,~50 images per $1,false,false,2026-12-31T12:21:04.268Z
+openai/gpt-image-2.6/sunburst/text-to-image,GPT Image 2.6 Sunburst,OpenAI,image,Text to image,0.02,image,~50 images per $1,false,false,2026-12-31T12:21:04.268Z
+google/nano-banana-3/edit,Nano Banana 3,Google,image,Image to image,0.027,image,~37 images per $1,false,false,2026-12-31T12:21:04.268Z
+google/nano-banana-3/text-to-image,Nano Banana 3,Google,image,Text to image,0.027,image,~37 images per $1,false,false,2026-12-31T12:21:04.268Z
+xai/grok-imagine-image/v2.0/edit,Grok Imagine Image 2.0,xAI,image,Image to image,0.0272,image,~36 images per $1,false,false,2026-12-31T12:21:04.268Z
+xai/grok-imagine-image/v2.0/text-to-image,Grok Imagine Image 2.0,xAI,image,Text to image,0.0272,image,~36 images per $1,false,false,2026-12-31T12:21:04.268Z
+deepseek-flash,DeepSeek Flash,DeepSeek,text,Chat,0.099,1M tokens,~10.1M tokens per $1,false,true,2026-12-31T12:21:04.268Z
+gpt-6-luna,GPT-6 Luna,OpenAI,text,Chat,0.1,1M tokens,~10.0M tokens per $1,false,false,2026-12-31T12:21:04.268Z
+deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,text,Chat,0.4356,1M tokens,~2.3M tokens per $1,false,true,2026-12-31T12:21:04.268Z
+gpt-6-sol,GPT-6 Sol,OpenAI,text,Chat,2,1M tokens,~0.5M tokens per $1,false,false,2026-12-31T12:21:04.268Z
+gpt-6.1-sol,GPT-6.1 Sol,OpenAI,text,Chat,2,1M tokens,~0.5M tokens per $1,false,false,2026-12-31T12:21:04.268Z
+gpt-6-astra,GPT-6 Astra,OpenAI,text,Chat,10,1M tokens,~0.1M tokens per $1,false,false,2026-12-31T12:21:04.268Z
